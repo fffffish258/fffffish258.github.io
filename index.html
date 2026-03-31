@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>開拓傾向測驗 | 願此行，終抵群星</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 宇宙星空背景 Canvas -->
+    <canvas id="starfield"></canvas>
+
+    <div class="container">
+        <!-- 首頁區塊 -->
+        <div id="home-screen" class="screen active">
+            <h1 class="title">開拓傾向測驗</h1>
+            <p class="intro-dialogue">「無名的人，無命的人。自荒原那端前來，身披群星的光彩。走吧，只管踏著太陽風行進。你終將回歸我的懷抱。只需向著那光前行！」</p>
+            <div class="decorative-line"></div>
+            <p class="subtitle">準備好登車了嗎？來發掘屬於你的開拓命途吧。</p>
+            <button id="start-btn" class="main-btn">求你了，來測！</button>
+        </div>
+
+        <!-- 測驗區塊 -->
+        <div id="quiz-screen" class="screen">
+            <div class="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <h2 id="question-text" class="question">載入問題中...</h2>
+            <div id="options-container" class="options">
+                <!-- 選項會透過 JS 產生 -->
+            </div>
+        </div>
+
+        <!-- 結果區塊 -->
+        <div id="result-screen" class="screen">
+            <h3 class="result-label">你的開拓傾向是</h3>
+            <h1 id="result-title" class="result-title">載入中...</h1>
+            <div class="result-card">
+                <div class="result-section">
+                    <p id="result-desc" class="result-desc"></p>
+                </div>
+                
+                <div class="result-section">
+                    <h4 class="section-title">領航員檔案 🚂</h4>
+                    <p id="result-lore" class="result-lore"></p>
+                </div>
+
+                <div class="result-section conclusion-section">
+                    <p id="result-conclusion" class="result-conclusion"></p>
+                </div>
+            </div>
+            
+            <p class="slogan">願此行，終抵群星！ ✨</p>
+            <button id="restart-btn" class="main-btn">再來測一次</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
